@@ -1,0 +1,21 @@
+[Application]
+name=com.camilo.RespuestasRapidas
+runtime=org.freedesktop.Platform/x86_64/24.08
+sdk=org.freedesktop.Sdk/x86_64/24.08
+command=respuestas_rapidas
+
+[Context]
+shared=ipc;
+sockets=x11;wayland;
+devices=dri;
+
+[Session Bus Policy]
+org.freedesktop.portal.Desktop=talk
+
+[Extension com.camilo.RespuestasRapidas.Debug]
+directory=lib/debug
+autodelete=true
+no-autodownload=true
+
+[Build]
+built-extensions=com.camilo.RespuestasRapidas.Debug;

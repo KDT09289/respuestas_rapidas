@@ -1,0 +1,30 @@
+app-id: com.camilo.RespuestasRapidas
+runtime: org.freedesktop.Platform
+runtime-version: '24.08'
+sdk: org.freedesktop.Sdk
+sdk-extensions:
+  - org.freedesktop.Sdk.Extension.rust-stable
+command: respuestas_rapidas
+finish-args:
+  - --socket=x11
+  - --socket=wayland
+  - --device=dri
+  - --share=ipc
+  - --talk-name=org.freedesktop.portal.Desktop
+
+modules:
+  - name: respuestas_rapidas
+    buildsystem: simple
+    build-options:
+      append-path: /usr/lib/sdk/rust-stable/bin
+      env:
+        CARGO_HOME: /run/build/respuestas_rapidas/cargo
+    build-commands:
+      - cargo --offline build --release
+      - install -Dm755 target/release/respuestas_rapidas /app/bin/respuestas_rapidas
+      - install -Dm644 respuestas_rapidas.png /app/share/icons/hicolor/256x256/apps/com.camilo.RespuestasRapidas.png
+      - install -Dm644 com.camilo.RespuestasRapidas.desktop /app/share/applications/com.camilo.RespuestasRapidas.desktop
+    sources:
+      - type: dir
+        path: .
+      - cargo-sources.json

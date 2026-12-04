@@ -1,0 +1,14 @@
+app_id = "com.camilo.RespuestasRapidas"
+app_name = "respuestas_rapidas"
+profile = "release"
+
+permissions = [
+    "--socket=x11",
+    "--socket=wayland",
+    "--device=dri",
+    "--share=ipc",
+    "--talk-name=org.freedesktop.portal.Desktop"
+]
+
+[desktopfile]
+terminal = false

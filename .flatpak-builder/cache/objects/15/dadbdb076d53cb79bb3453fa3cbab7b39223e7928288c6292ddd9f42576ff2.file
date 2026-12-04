@@ -1,0 +1,5 @@
+[Runtime]
+name=com.camilo.RespuestasRapidas.Debug
+
+[ExtensionOf]
+ref=app/com.camilo.RespuestasRapidas/x86_64/master
