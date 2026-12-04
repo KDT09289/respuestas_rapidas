@@ -1,8 +1,0 @@
-[Desktop Entry]
-Name=Respuestas Rápidas
-Comment=Gestor de respuestas rápidas
-Exec=respuestas_rapidas
-Icon=com.camilo.RespuestasRapidas
-Terminal=false
-Type=Application
-Categories=Utility;
